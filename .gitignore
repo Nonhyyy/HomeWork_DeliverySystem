@@ -1,1 +1,5 @@
-﻿/hw/hw.csproj
+﻿bin/
+obj/
+.idea/
+.vs/
+*.user
